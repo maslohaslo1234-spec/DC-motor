@@ -26,6 +26,7 @@
 This week I couldn't think of a cool project, and suddenly it was Wednesday and I still didn't know what to make. Eventually, I decided to build a simple DC motor using some wire, a MOSFET, and a Hall sensor. The mechanical parts will be 3D printed, and the motor will be powered by my bench power supply.
 
 I started by drawing the schematic in KiCad. First, I added the power input and a 100 µF capacitor across it. Then I added an IRF9540N MOSFET, an A3144 Hall sensor, a 1N5822 diode, a 10 kΩ resistor, and a coil. I connected everything as shown in the schematic below:
+ 
 
 ![Zrzut ekranu 2026-11-07 101443](https://halflife.hackclub-assets.com/sessions/D1H5wjMaoqfsZfeTslugwWB4nIQcEzNR/f3518f93b43eaa427eb26db3bfe0275e30c47cc91d1afb01b72fb04fbbf3d6a2.png)
 
@@ -66,7 +67,7 @@ The axis is an M8 x 40 bolt with its head sunk into the base. On it there are a 
 - The magnet pockets were first 35 mm from the axis, so they were on the very edge of the 80 mm disc. I moved them to 30 mm and moved the bobbin and the sensor to the same distance.
 - I first left only a 3 mm gap under the rotor. The coil is about 7 mm high, so the base is now 9 mm below the rotor and a spacer holds the rotor up.
 - I first made the hole in the rotor's middle 8.5 mm. The inner ring of the bearing is about 12 mm wide, so it would rub on the spinning rotor. I changed the hole to 16 mm and added a spacer between the inner rings.
-- The sensor holder was almost touching the bobbin, so I moved it
+- The sensor holder was almost touching the bobbin, so I moved it 
 - The bolt: I calculated the length from the stack of parts (base, spacer, two bearings, washer, nut) and chose M8 x 40.
 
 ### 5. Assembly (time: 0.7h)
